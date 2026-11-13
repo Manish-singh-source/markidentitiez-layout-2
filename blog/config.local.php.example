@@ -1,0 +1,15 @@
+<?php
+
+return [
+    // Generate with password_hash() and paste the resulting hash here.
+    'admin_password_hash' => '',
+
+    // These defaults match a standard local XAMPP MySQL installation.
+    'db_host' => '127.0.0.1',
+    'db_port' => '3306',
+    'db_name' => 'markidentitiez',
+    'db_user' => 'root',
+    'db_password' => '',
+
+    'timezone' => 'Asia/Kolkata',
+];

@@ -68,7 +68,7 @@
                                 <li><a href="about-us.php">About Us</a></li>
                                 <li><a href="service.php">Services</a></li>
                                 <li><a href="portfolio.php">Case Studies</a></li>
-                                <li><a href="#">Blog</a></li>
+                                <li><a href="<?php echo htmlspecialchars($siteBasePath . '/blog', ENT_QUOTES, 'UTF-8'); ?>">Blog</a></li>
                                 <li><a href="contactus.php">Contact Us</a></li>
                             </ul>
                         </div>

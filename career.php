@@ -290,7 +290,7 @@ include('layouts/header.php'); ?>
                 </div>
                 <div class="col-lg-7">
                     <div class="tp-contact-form-wrap">
-                        <form id="contact-form" action="career-send.php" method="POST" enctype="multipart/form-data">
+                        <form id="contact-form" action="career-send" method="POST" enctype="multipart/form-data">
                             <div class="row">
                                 <div class="col-lg-6">
                                     <div class="tp-contact-form-input mb-20">
