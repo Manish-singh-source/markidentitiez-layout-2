@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteRule ^blog/?$ blog/index.php [L,QSA]
+RewriteRule ^blog/admin/?$ blog/admin.php [L,QSA]

@@ -47,7 +47,7 @@ function contact_build_mailer()
     $mail->Host = gethostbyname('smtp.gmail.com');
     $mail->SMTPAuth = true;
     $mail->Username = 'support@technofra.com';
-    $mail->Password = 'kcdi vqko dwgv yaku';
+    $mail->Password = 'khlimydrzpmcefvk';
     $mail->SMTPSecure = 'tls';
     $mail->Port = 587;
     $mail->Timeout = 20;

@@ -8,6 +8,9 @@ $seoMeta = mi_resolve_seo_meta(
     $pageMetaRobots ?? '',
     $pageMetaImage ?? ''
 );
+$siteBasePath = isset($siteBasePath)
+    ? rtrim(str_replace('\\', '/', $siteBasePath), '/')
+    : rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? '/')), '/');
 ?>
 <!doctype html>
 <html class="no-js agntix-dark" lang="en">
@@ -15,6 +18,7 @@ $seoMeta = mi_resolve_seo_meta(
 <head>
 
     <meta charset="utf-8">
+    <base href="<?php echo htmlspecialchars(($siteBasePath === '' ? '/' : $siteBasePath . '/'), ENT_QUOTES, 'UTF-8'); ?>">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <title><?php echo htmlspecialchars($seoMeta['title'], ENT_QUOTES, 'UTF-8'); ?></title>
     <meta name="description" content="<?php echo htmlspecialchars($seoMeta['description'], ENT_QUOTES, 'UTF-8'); ?>">
@@ -295,16 +299,7 @@ $resolvedBodyDataBgColor = $bodyDataBgColor ?? '#000';
                         <li><a href="portfolio-perspective-slider.html">Paspective Showcase</a></li>
                     </ul>
                 </li>
-                <li class="has-dropdown is-active">
-                    <a href="#">Blog</a>
-                    <ul class="tp-submenu submenu">
-                        <li><a href="blog-grid.html">Blog Grid</a></li>
-                        <li><a href="blog-standard.html">Blog Classic</a></li>
-                        <li><a href="blog-list.html">Blog Listing</a></li>
-                        <li><a href="blog-masonry.html">Masonry</a></li>
-                        <li><a href="blog-details.html">Blog Single Post</a></li>
-                    </ul>
-                </li>
+                <li><a href="<?php echo htmlspecialchars($siteBasePath . '/blog', ENT_QUOTES, 'UTF-8'); ?>">Blog</a></li>
                 <li class="has-dropdown is-active">
                     <a href="#">Shop</a>
                     <ul class="tp-submenu submenu">
