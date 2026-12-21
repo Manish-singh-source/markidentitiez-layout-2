@@ -299,8 +299,8 @@ Shape The Experience.</h4>
                 <article class="mi-service-showcase-card">
                     <span class="mi-service-showcase-card-num">01</span>
                     <span class="mi-service-showcase-card-line"></span>
-                    <h3><a href="brand-positioning.php">Brand Strategy</a></h3>
-                    <a class="mi-service-showcase-card-arrow" href="brand-positioning.php" aria-label="Explore Brand Strategy">
+                    <h3><a href="logo-design-brand-management.php">Logo Design & Brand Management</a></h3>
+                    <a class="mi-service-showcase-card-arrow" href="logo-design-brand-management.php" aria-label="Explore Logo Design and Brand Management">
                         <span></span>
                     </a>
                 </article>
@@ -386,6 +386,17 @@ Shape The Experience.</h4>
                     </a>
                 </article>
             </div>
+            <script>
+                document.querySelectorAll('.mi-service-showcase-card').forEach(function (card) {
+                    var link = card.querySelector('.mi-service-showcase-card-arrow');
+                    if (!link) return;
+                    card.style.cursor = 'pointer';
+                    card.addEventListener('click', function (e) {
+                        if (e.target.closest('a')) return;
+                        window.location.href = link.getAttribute('href');
+                    });
+                });
+            </script>
         </div>
     </section>
     <!-- service showcase end -->

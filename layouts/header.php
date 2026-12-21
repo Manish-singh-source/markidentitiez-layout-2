@@ -253,8 +253,8 @@ $resolvedBodyDataBgColor = $bodyDataBgColor ?? '#000';
                         <li><a href="brand-architecture.php">Brand Architecture</a></li>
                         <li><a href="brand-positioning.php">Brand Positioning</a></li>
                         <li><a href="visual-brand-language.php">Visual Brand Language</a></li>
-                        <!-- <li><a href="#">Communication Design</a></li> -->
                         <li><a href="brand-tonality-messaging.php">Brand Tonality & Messaging</a></li>
+                        <li><a href="communication-design.php">Communication Design</a></li>
                     </ul>
                 </li>
                 <li><a href="portfolio.php">Portfolio</a></li>
