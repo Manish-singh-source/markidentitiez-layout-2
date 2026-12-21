@@ -33,7 +33,7 @@ function mi_sitemap_path_label(string $path): string
         '/brand-proposition.php' => 'Brand Proposition',
         '/brand-tonality-messaging.php' => 'Brand Tonality & Messaging',
         '/communication-design.php' => 'Communication Design',
-        '/logo-design-brand-management.php' => 'Logo Design & Brand Management',
+        '/logo-design-brand-management.php' => 'Logo & Brand Management',
         '/packaging-design.php' => 'Packaging Design',
         '/visual-brand-language.php' => 'Visual Brand Language',
         '/globalocean.php' => 'Global Ocean',

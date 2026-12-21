@@ -1,5 +1,5 @@
 <?php
-$title = "Logo Design & Brand Management";
+$title = "Logo & Brand Management";
 include("layouts/header.php"); ?>
 
 <style>
@@ -309,7 +309,7 @@ include("layouts/header.php"); ?>
         <div class="container container-1750">
             <div class="row align-items-end mb-70">
                 <div class="col-xl-8 col-lg-8">
-                    <span class="bi-kicker d-inline-block mb-25">Logo Design & Brand Management</span>
+                    <span class="bi-kicker d-inline-block mb-25">Logo & Brand Management</span>
                     <h1 class="bi-hero-title text-white tp-char-animation">Design a logo system your brand can grow with.</h1>
                 </div>
                 <div class="col-xl-4 col-lg-4">
@@ -364,7 +364,7 @@ include("layouts/header.php"); ?>
                 </div>
                 <div class="col-lg-7">
                     <p class="bi-copy mb-35">
-                        Logo Design & Brand Management helps your business build a recognizable visual mark and use it correctly across every platform. At Mark Identitiez, we create logo systems, usage rules, file formats, and brand asset structures that keep your brand professional and consistent.
+                        Logo & Brand Management helps your business build a recognizable visual mark and use it correctly across every platform. At Mark Identitiez, we create logo systems, usage rules, file formats, and brand asset structures that keep your brand professional and consistent.
                     </p>
                     <div class="bi-pill-list">
                         <span>Logo concept</span>

@@ -299,8 +299,8 @@ Shape The Experience.</h4>
                 <article class="mi-service-showcase-card">
                     <span class="mi-service-showcase-card-num">01</span>
                     <span class="mi-service-showcase-card-line"></span>
-                    <h3><a href="logo-design-brand-management.php">Logo Design & Brand Management</a></h3>
-                    <a class="mi-service-showcase-card-arrow" href="logo-design-brand-management.php" aria-label="Explore Logo Design and Brand Management">
+                    <h3><a href="logo-design-brand-management.php">Logo & Brand Management</a></h3>
+                    <a class="mi-service-showcase-card-arrow" href="logo-design-brand-management.php" aria-label="Explore Logo and Brand Management">
                         <span></span>
                     </a>
                 </article>
