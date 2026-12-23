@@ -18,6 +18,7 @@ $siteBasePath = isset($siteBasePath)
 <head>
 
     <meta charset="utf-8">
+    <?php include __DIR__ . '/analytics.php'; ?>
     <base href="<?php echo htmlspecialchars(($siteBasePath === '' ? '/' : $siteBasePath . '/'), ENT_QUOTES, 'UTF-8'); ?>">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <title><?php echo htmlspecialchars($seoMeta['title'], ENT_QUOTES, 'UTF-8'); ?></title>
