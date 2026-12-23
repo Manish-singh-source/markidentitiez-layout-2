@@ -1,5 +1,6 @@
 <?php
 $title = "Logo & Brand Management";
+$pageMetaDescription ="Strengthen your market presence with logo design and brand management services that improve recognition, consistency";
 include("layouts/header.php"); ?>
 
 <style>
@@ -64,7 +65,10 @@ include("layouts/header.php"); ?>
         padding-top: 24px;
     }
 
-    .bi-stat h4 {
+    .bi-stat .bi-stat-num {
+        font-family: var(--tp-ff-heading);
+        font-weight: 500;
+        margin-top: 0;
         color: #fff;
         font-size: clamp(42px, 5vw, 84px);
         line-height: .9;
@@ -154,6 +158,14 @@ include("layouts/header.php"); ?>
         border-bottom: 1px solid rgba(255, 255, 255, .14);
     }
 
+    .bi-cta .ar-about-us-4-text-title {
+        font-family: var(--tp-ff-heading);
+        line-height: 1.2;
+        margin-top: 0;
+        margin-bottom: .5rem;
+        color: #fff;
+    }
+
     @media (max-width: 767px) {
 
         .bi-hero-img,
@@ -175,9 +187,88 @@ include("layouts/header.php"); ?>
         padding-top: 120px;
     }
 
+    .bi-hero-break {
+        display: none;
+    }
+
+    @media (max-width: 1599px) {
+        .bi-hero-img {
+            min-height: 0;
+        }
+
+        .bi-hero-img img {
+            height: auto;
+        }
+    }
+
+    /* laptop: compact stats so the column matches the full-height hero image */
+    @media (min-width: 992px) and (max-width: 1599px) {
+        .bi-hero-stats {
+            display: flex;
+            flex-direction: column;
+            flex-wrap: nowrap;
+            justify-content: space-between;
+            height: calc(100% - 30px) !important;
+        }
+
+        .bi-hero-stats .bi-stat {
+            margin-bottom: 0 !important;
+            padding-top: 12px;
+        }
+
+        .bi-hero-stats .bi-stat .bi-stat-num {
+            font-size: clamp(30px, 3vw, 46px);
+            margin-bottom: 4px;
+        }
+
+        .bi-hero-stats .bi-stat > span {
+            font-size: 14px;
+            line-height: 1.4;
+            display: block;
+        }
+    }
+
+    @media (min-width: 1200px) and (max-width: 1399px) {
+        .bi-hero-stats .bi-stat {
+            padding-top: 8px;
+        }
+
+        .bi-hero-stats .bi-stat .bi-stat-num {
+            font-size: 34px;
+            margin-bottom: 2px;
+        }
+
+        .bi-hero-stats .bi-stat > span {
+            font-size: 13px;
+            line-height: 1.35;
+        }
+    }
+
+    @media (min-width: 992px) and (max-width: 1199px) {
+        .bi-hero-stats .bi-stat {
+            padding-top: 8px;
+        }
+
+        .bi-hero-stats .bi-stat .bi-stat-num {
+            font-size: 28px;
+            margin-bottom: 2px;
+        }
+
+        .bi-hero-stats .bi-stat > span {
+            font-size: 12px;
+            line-height: 1.35;
+        }
+    }
+
+    @media (min-width: 1400px) {
+        .bi-hero-break {
+            display: inline;
+        }
+    }
+
     @media (min-width: 1400px) {
         .bi-hero-title {
-            font-size: clamp(70px, 12vw, 100px);
+            font-size: clamp(70px, 12vw, 85px);
             line-height: .94;
             letter-spacing: 0;
         }
@@ -189,7 +280,7 @@ include("layouts/header.php"); ?>
 
     @media (min-width: 1200px) and (max-width: 1399px) {
         .bi-hero-title {
-            font-size: clamp(70px, 12vw, 70px);
+            font-size: clamp(60px, 12vw, 60px);
             line-height: .94;
             letter-spacing: 0;
         }
@@ -221,7 +312,7 @@ include("layouts/header.php"); ?>
 
     @media (min-width: 992px) and (max-width: 1199px) {
         .bi-hero-title {
-            font-size: clamp(60px, 12vw, 50px);
+            font-size: clamp(52px, 12vw, 52px);
             line-height: .94;
             letter-spacing: 0;
         }
@@ -253,7 +344,7 @@ include("layouts/header.php"); ?>
 
     @media (min-width: 768px) and (max-width: 991px) {
         .bi-hero-title {
-            font-size: clamp(60px, 12vw, 50px);
+            font-size: clamp(50px, 12vw, 50px);
             line-height: .94;
             letter-spacing: 0;
             margin-bottom: 15px;
@@ -269,7 +360,7 @@ include("layouts/header.php"); ?>
 
     @media (min-width: 576px) and (max-width: 767px) {
         .bi-hero-title {
-            font-size: clamp(60px, 12vw, 40px);
+            font-size: clamp(50px, 12vw, 50px);
             line-height: .94;
             letter-spacing: 0;
             margin-bottom: 15px;
@@ -278,7 +369,7 @@ include("layouts/header.php"); ?>
 
     @media (max-width: 575px) {
         .bi-hero-title {
-            font-size: clamp(30px, 12vw, 35px);
+            font-size: clamp(28px, 12vw, 31px);
             line-height: .94;
             letter-spacing: 1;
             margin-bottom: 15px;
@@ -310,11 +401,11 @@ include("layouts/header.php"); ?>
             <div class="row align-items-end mb-70">
                 <div class="col-xl-8 col-lg-8">
                     <span class="bi-kicker d-inline-block mb-25">Logo & Brand Management</span>
-                    <h1 class="bi-hero-title text-white tp-char-animation">Design a logo system your brand can grow with.</h1>
+                    <h1 class="bi-hero-title text-white tp-char-animation">Logo Design Agency in Mumbai: design a logo system your brand can <br class="bi-hero-break">grow with.</h1>
                 </div>
                 <div class="col-xl-4 col-lg-4">
                     <p class="bi-hero-copy mb-35">
-                        We design meaningful logos and manage brand assets so your brand stays clear, professional, and consistent everywhere.
+                        We design meaningful logos and manage brand assets so your brand stays clear, professional, and consistent everywhere. Our professional logo designers in Mumbai plan every mark for the places your customers will see it, from a phone screen to a shop sign.
                     </p>
                     <a class="tp-btn-white-border tp-btn-transparent" href="mailto:info@markidentitiez.com">
                         <span>Create your logo system</span>
@@ -328,23 +419,23 @@ include("layouts/header.php"); ?>
                     </div>
                 </div>
                 <div class="col-lg-4">
-                    <div class="row h-100">
+                    <div class="row h-100 bi-hero-stats">
                         <div class="bi-stat mb-35">
-                            <h4><span class="purecounter" data-purecounter-duration="1" data-purecounter-end="5">0</span></h4>
+                            <div class="bi-stat-num"><span class="purecounter" data-purecounter-duration="1" data-purecounter-end="5">0</span></div>
                             <span>Core logo focus: concept, clarity, recall, scalability, and usability.</span>
                         </div>
 
                         <div class="bi-stat mb-35">
-                            <h4><span class="purecounter" data-purecounter-duration="1" data-purecounter-end="360">0</span>°</h4>
+                            <div class="bi-stat-num"><span class="purecounter" data-purecounter-duration="1" data-purecounter-end="360">0</span>°</div>
                             <span>Logo system prepared for digital, print, signage, social media, and business use.</span>
                         </div>
 
                         <div class="bi-stat mb-35">
-                            <h4><span class="purecounter" data-purecounter-duration="1" data-purecounter-end="1">0</span></h4>
+                            <div class="bi-stat-num"><span class="purecounter" data-purecounter-duration="1" data-purecounter-end="1">0</span></div>
                             <span>One controlled logo system with primary, secondary, icon, and monochrome versions.</span>
                         </div>
                         <div class="bi-stat">
-                            <h4><span class="purecounter" data-purecounter-duration="1" data-purecounter-end="100">0</span>%</h4>
+                            <div class="bi-stat-num"><span class="purecounter" data-purecounter-duration="1" data-purecounter-end="100">0</span>%</div>
                             <span>Organized brand assets and usage rules for long-term brand consistency.</span>
                         </div>
                     </div>
@@ -363,8 +454,11 @@ include("layouts/header.php"); ?>
                     <h2 class="bi-section-title mb-40">A strong logo creates recognition. Brand management keeps it consistent.</h2>
                 </div>
                 <div class="col-lg-7">
+                    <p class="bi-copy mb-20">
+                        Logo & Brand Management helps your business build a recognizable visual mark and use it correctly across every platform.
+                    </p>
                     <p class="bi-copy mb-35">
-                        Logo & Brand Management helps your business build a recognizable visual mark and use it correctly across every platform. At Mark Identitiez, we create logo systems, usage rules, file formats, and brand asset structures that keep your brand professional and consistent.
+                        As a logo design agency in Mumbai, we handle the logo and what comes after it. You also get a brand management agency in Mumbai that keeps your files, colors and usage rules in order as your business grows.
                     </p>
                     <div class="bi-pill-list">
                         <span>Logo concept</span>
@@ -405,7 +499,7 @@ include("layouts/header.php"); ?>
                         </div>
                     </div>
                 </div>
-                 <div class="col-lg-12">
+                <div class="col-lg-12">
                     <div class="bi-image-card tp--hover-item mb-30">
                         <div class="tp--hover-img" data-displacement="assets/img/webgl/1.jpg" data-intensity="0.6" data-speedin="1" data-speedout="1">
                             <img src="assets/img/new-images/logo-desgin.png" alt="Brand management system across digital and print applications">
@@ -423,7 +517,7 @@ include("layouts/header.php"); ?>
             <div class="row mb-60">
                 <div class="col-lg-7">
                     <span class="bi-eyebrow d-inline-block mb-25">What you get</span>
-                    <h2 class="bi-section-title">A complete logo system that looks professional and stays consistent everywhere.</h2>
+                    <h2 class="bi-section-title">Logo and brand identity design that looks professional and stays consistent everywhere.</h2>
                 </div>
             </div>
             <div class="bi-system-item">
@@ -433,7 +527,7 @@ include("layouts/header.php"); ?>
                         <h4>Logo Concept Development</h4>
                     </div>
                     <div class="col-lg-7">
-                        <p>We create meaningful logo concepts based on your business, category, audience, and visual direction.</p>
+                        <p>We create meaningful logo concepts based on your business, category, audience, and visual direction. You work with professional logo designers in Mumbai who explain the thinking behind each concept.</p>
                     </div>
                 </div>
             </div>
@@ -466,7 +560,7 @@ include("layouts/header.php"); ?>
                         <h4>Brand Asset Management</h4>
                     </div>
                     <div class="col-lg-7">
-                        <p>We organize logo files, color codes, fonts, templates, and brand assets for easy and correct use.</p>
+                        <p>We organize logo files, color codes, fonts, templates, and brand assets for easy and correct use. With one brand management agency in Mumbai looking after them, your team and vendors always work from the right files.</p>
                     </div>
                 </div>
             </div>
@@ -492,9 +586,9 @@ include("layouts/header.php"); ?>
                     <span class="bi-eyebrow d-inline-block mb-25">Working process</span>
                     <h2 class="bi-section-title">From first logo idea to a managed brand system.</h2>
                 </div>
-                <div class="col-lg-5">
+                <!-- <div class="col-lg-5">
                     <p class="bi-copy mb-0">We turn logo ideas into a complete, usable, and controlled brand asset system for everyday business use.</p>
-                </div>
+                </div> -->
             </div>
             <div class="row gx-30">
                 <div class="col-lg-3 col-md-6 mb-30">
@@ -515,7 +609,7 @@ include("layouts/header.php"); ?>
                     <div class="bi-process-card">
                         <span>03</span>
                         <h4>Build Logo System</h4>
-                        <p>We finalize logo variations, color versions, lockups, icon marks, and required file formats.</p>
+                        <p>We finalize logo variations, color versions, lockups, icon marks, and required file formats. This is where logo and brand identity design come together as one set.</p>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 mb-30">
@@ -539,13 +633,13 @@ include("layouts/header.php"); ?>
                         <div class="swiper-container tp-brand-active">
                             <div class="swiper-wrapper slide-transtion">
                                 <div class="swiper-slide">
-                                    <h2 class="ar-about-us-4-text-title">CREATE A LOGO PEOPLE RECOGNIZE</h2>
+                                    <div class="ar-about-us-4-text-title">CREATE A LOGO PEOPLE RECOGNIZE</div>
                                 </div>
                                 <div class="swiper-slide">
-                                    <h2 class="ar-about-us-4-text-title">MANAGE YOUR BRAND CONSISTENTLY</h2>
+                                    <div class="ar-about-us-4-text-title">MANAGE YOUR BRAND CONSISTENTLY</div>
                                 </div>
                                 <div class="swiper-slide">
-                                    <h2 class="ar-about-us-4-text-title">BUILD A COMPLETE LOGO SYSTEM</h2>
+                                    <div class="ar-about-us-4-text-title">BUILD A COMPLETE LOGO SYSTEM</div>
                                 </div>
                             </div>
                         </div>
